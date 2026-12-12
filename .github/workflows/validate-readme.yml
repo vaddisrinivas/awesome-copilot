@@ -15,6 +15,9 @@ on:
       - "docs/**"
       - "skills/**"
 
+permissions:
+  contents: read
+
 jobs:
   validate-readme:
     permissions:
