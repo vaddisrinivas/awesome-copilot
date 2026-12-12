@@ -5,6 +5,9 @@ on:
     - cron: '0 1 * * *' # Daily at 1am UTC
   workflow_dispatch: # Manual trigger
 
+permissions:
+  contents: read
+
 jobs:
   report-traffic:
     runs-on: ubuntu-latest
